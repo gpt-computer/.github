@@ -20,7 +20,7 @@
   <tr>
     <td width="50%">
       <h3><a href="https://github.com/gpt-computer/gpu-fabric">gpu-fabric</a></h3>
-      <p>GPU infrastructure for AI workloads.</p>
+      <p>GPU infrastructure experiments for AI workloads.</p>
     </td>
     <td width="50%">
       <h3><a href="https://github.com/gpt-computer/mcp-databases">mcp-databases</a></h3>
@@ -33,8 +33,6 @@
   <a href="https://github.com/orgs/gpt-computer/repositories">Browse all repositories</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/search?q=org%3Agpt-computer+is%3Aissue+is%3Aopen+label%3A%22help+wanted%22&type=issues">Find help wanted issues</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/orgs/gpt-computer/discussions">Join discussions</a>
 </p>
 
 ## Ecosystem organizations
