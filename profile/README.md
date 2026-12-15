@@ -1,55 +1,46 @@
-## Connect with us
+<div align="center">
+  <img src="https://github.com/gpt-computer.png?size=128" width="128" height="128" alt="GPT Computer avatar" />
+  <h1>GPT Computer</h1>
+  <p><strong>Open-source tools for building, running, and connecting AI agents.</strong></p>
+</div>
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/gpt-computer/gpt-computer">gpt-computer</a></h3>
+      <p>The GPT Computer desktop agent project.</p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/gpt-computer/serve">serve</a></h3>
+      <p>An AI-native framework for building, connecting, and deploying intelligent services over gRPC, HTTP, and WebSockets.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/gpt-computer/gpu-fabric">gpu-fabric</a></h3>
+      <p>GPU infrastructure for AI workloads.</p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/gpt-computer/mcp-databases">mcp-databases</a></h3>
+      <p>Database integrations for the Model Context Protocol ecosystem.</p>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <a href="https://discuss.khulnasoft.com/" title="Community Forum">
-    <img src="../assets/social-icons/discourse.svg" alt="Discourse" width="30" height="30" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="mailto:community@khulnasoft.com" title="Email Community">
-    <img src="../assets/social-icons/email.svg" alt="Email" width="30" height="30" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://slack.khulnasoft.com/" title="Join our Slack">
-    <img src="../assets/social-icons/slack.svg" alt="Slack" width="30" height="30" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://twitter.com/khulnasoft" title="Follow us on X">
-    <img src="../assets/social-icons/twitter.svg" alt="X (Twitter)" width="30" height="30" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/khulnasoft" title="GitHub">
-    <img src="../assets/social-icons/github.svg" alt="GitHub" width="30" height="30" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/company/khulnasoft" title="LinkedIn">
-    <img src="../assets/social-icons/linkedIn.svg" alt="LinkedIn" width="30" height="30" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://hub.docker.com/u/khulnasoft/" title="Docker Hub">
-    <img src="../assets/social-icons/docker.svg" alt="Docker Hub" width="30" height="30" />
-  </a>
+  <a href="https://github.com/orgs/gpt-computer/repositories">Browse all repositories</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/search?q=org%3Agpt-computer+is%3Aissue+is%3Aopen+label%3A%22help+wanted%22&type=issues">Find help wanted issues</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/orgs/gpt-computer/discussions">Join discussions</a>
 </p>
 
-## Get involved
+## Ecosystem organizations
 
 <p align="center">
-  <a href="https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+org%3Akhulnasoft+org%3Anrelab+org%3Agpt-computer+org%3ACtxOS+org%3Arust-sdk+org%3Anetbpf+org%3Aoctotask+org%3Aiscexpo+label%3A%22help+wanted%22+" title="Find good first contributions and help wanted issues">
-    <img alt="Help wanted issues across KhulnaSoft organizations" src="https://img.shields.io/github/issues-search?label=help%20wanted&query=is%3Aopen%20is%3Aissue%20archived%3Afalse%20org%3Akhulnasoft%20org%3Anrelab%20org%3Agpt-computer%20org%3ACtxOS%20org%3Arust-sdk%20org%3Anetbpf%20org%3Aoctotask%20org%3Aiscexpo%20label%3A%22help%20wanted%22" />
-  </a>
-  &nbsp;
-  <a href="https://slack.khulnasoft.com/" title="Join the KhulnaSoft community on Slack">
-    <img alt="Join KhulnaSoft on Slack" src="https://img.shields.io/badge/Slack-Join%20Community-4A154B?logo=slack&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://twitter.com/khulnasoft" title="Follow KhulnaSoft on X">
-    <img alt="Follow KhulnaSoft on X" src="https://img.shields.io/twitter/follow/khulnasoft?label=Follow%20on%20X&style=social" />
-  </a>
-</p>
-
-## Our GitHub organizations
-
-<p align="center">
-  Explore the projects and communities across the KhulnaSoft organization network.
+  Explore the projects and communities across the connected KhulnaSoft organization network.
 </p>
 
 <table align="center">
@@ -114,3 +105,21 @@
     </td>
   </tr>
 </table>
+
+## Connect
+
+<p align="center">
+  <a href="https://discuss.khulnasoft.com/" title="Community Forum"><img src="../assets/social-icons/discourse.svg" alt="Discourse" width="30" height="30" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:community@khulnasoft.com" title="Email Community"><img src="../assets/social-icons/email.svg" alt="Email" width="30" height="30" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://slack.khulnasoft.com/" title="Join our Slack"><img src="../assets/social-icons/slack.svg" alt="Slack" width="30" height="30" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://twitter.com/khulnasoft" title="Follow us on X"><img src="../assets/social-icons/twitter.svg" alt="X (Twitter)" width="30" height="30" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/gpt-computer" title="GitHub"><img src="../assets/social-icons/github.svg" alt="GitHub" width="30" height="30" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/company/khulnasoft" title="LinkedIn"><img src="../assets/social-icons/linkedIn.svg" alt="LinkedIn" width="30" height="30" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://hub.docker.com/u/khulnasoft/" title="Docker Hub"><img src="../assets/social-icons/docker.svg" alt="Docker Hub" width="30" height="30" /></a>
+</p>
