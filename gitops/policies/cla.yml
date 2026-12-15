@@ -15,6 +15,5 @@ configuration:
     bypassUsers:
       - khulnasoft
     signRepos:
-      - repoName: .github
-        fileName: approvedBots.csv
-        companyName: khulnasoft
+      - repoName: cla-approved
+        fileName: cla-approved-bots.yml

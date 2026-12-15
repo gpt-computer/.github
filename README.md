@@ -12,7 +12,6 @@ Community Health Files are standard documents (such as CONTRIBUTING.md, CODE_OF_
 | `SECURITY.md` | Vulnerability reporting and response policy |
 | `LICENSE` | MIT license applied to organization repositories |
 | `CLA/khulnasoft.yml` | Contributor License Agreement in YAML form for the CLA-checking bot |
-| `CLA/approvedBots.csv` | Bot accounts exempt from CLA signing requirements |
 | `profile/README.md` | Organization profile page (`github.com/khulnasoft`) |
 | `gitops/policies/` | GitOps repository policy definitions (see note below) |
 | `renovate-config.json` | Organization-level Renovate preset (`config:base`) |
@@ -20,7 +19,7 @@ Community Health Files are standard documents (such as CONTRIBUTING.md, CODE_OF_
 
 ## Contributor License Agreement
 
-The organization-level Contributor License Agreement lives in [`CLA/khulnasoft.yml`](./CLA/khulnasoft.yml), consumed by the CLA-checking bot configured in [`gitops/policies/cla.yml`](./gitops/policies/cla.yml). Bots listed in [`CLA/approvedBots.csv`](./CLA/approvedBots.csv) (Dependabot, GitHub Actions, Renovate) are exempt from signing requirements.
+The organization-level Contributor License Agreement lives in [`CLA/khulnasoft.yml`](./CLA/khulnasoft.yml), consumed by the CLA-checking bot configured in [`gitops/policies/cla.yml`](./gitops/policies/cla.yml). Approved bot signatories are tracked in the `cla-approved` repository (`cla-approved-bots.yml`) as configured in the CLA policy.
 
 ## GitOps policies
 
